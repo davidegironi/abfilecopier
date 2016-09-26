@@ -14,7 +14,7 @@ namespace AB.FileCopier.Service
         public ServiceMain()
         {
             ServiceWorker serviceWorker1 = new ServiceWorker();
-            ServiceManager = new AB.Service.ABServiceManager(1, () => serviceWorker1.Do());
+            ServiceManager = new AB.Service.ABServiceManager(60, () => serviceWorker1.Do());
 
             InitializeComponent();
         }
