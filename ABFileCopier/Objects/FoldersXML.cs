@@ -9,7 +9,7 @@ using System;
 using System.Collections.Generic;
 using System.Xml.Serialization;
 
-namespace AB.FileCopier.Service.Objects
+namespace AB.FileCopier.Objects
 {
     [Serializable()]
     public class FoldersXML

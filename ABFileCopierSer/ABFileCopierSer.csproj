@@ -64,9 +64,6 @@
     <Compile Include="InstallerMain.Designer.cs">
       <DependentUpon>InstallerMain.cs</DependentUpon>
     </Compile>
-    <Compile Include="Objects\FileCopierXML.cs" />
-    <Compile Include="Objects\FilesXML.cs" />
-    <Compile Include="Objects\FoldersXML.cs" />
     <Compile Include="ServiceMain.cs">
       <SubType>Component</SubType>
     </Compile>
@@ -86,6 +83,12 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ABFileCopier\ABFileCopier.csproj">
+      <Project>{6e6f1233-fa3f-4101-ac69-68bb856bf0b7}</Project>
+      <Name>ABFileCopier</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

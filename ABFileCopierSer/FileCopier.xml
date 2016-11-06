@@ -2,27 +2,27 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 	<Files>
 		<File>
-			<Cron>12 * * * *</Cron>
-			<Orig>testfile1/test1.txt</Orig>
-			<Move>false</Move>
-			<OverWrite>true</OverWrite>
+			<Cron>crontab_expression</Cron>
+			<Orig>origin_file</Orig>
+			<Move>true|false</Move>
+			<OverWrite>true|false</OverWrite>
 			<Dests>
-				<Dest>testfile1/test1-1.txt</Dest>
-				<Dest>testfile1/test1-2.txt</Dest>
+				<Dest>destination_filepath1</Dest>
+				<Dest>destination_filepath2</Dest>
 			</Dests>
 		</File>
 	</Files>
 	<Folders>
 		<Folder>
-			<Cron>* * * * *</Cron>
-			<Orig>testdir1</Orig>
-			<Move>false</Move>
-			<OverWrite>false</OverWrite>
+			<Cron>crontab_expression</Cron>
+			<Orig>origin_folder</Orig>
+			<Move>true|false</Move>
+			<OverWrite>true|false</OverWrite>
 			<Dests>
-				<Dest>testdir1-1</Dest>
-				<Dest>testdir1-2</Dest>
+				<Dest>destionation_folder1</Dest>
+				<Dest>destionation_folder2</Dest>
 			</Dests>
-			<FileMask>*.txt</FileMask>
+			<FileMask>filemask_to_copy</FileMask>
 		</Folder>
 	</Folders>
 </root>

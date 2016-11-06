@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Files>
+		<File>
+			<Cron>12 * * * *</Cron>
+			<Orig>testfile1/test1.txt</Orig>
+			<Move>false</Move>
+			<OverWrite>true</OverWrite>
+			<Dests>
+				<Dest>testfile2/test1-1.txt</Dest>
+				<Dest>testfile2/test1-2.txt</Dest>
+			</Dests>
+		</File>
+    <File>
+      <Cron>12 * * * *</Cron>
+      <Orig>testfile1/test2.txt</Orig>
+      <Move>true</Move>
+      <OverWrite>true</OverWrite>
+      <Dests>
+        <Dest>testfile2/test2-2.txt</Dest>
+      </Dests>
+    </File>
+	</Files>
+	<Folders>
+		<Folder>
+			<Cron>* * * * *</Cron>
+			<Orig>testdir1</Orig>
+			<Move>false</Move>
+			<OverWrite>false</OverWrite>
+			<Dests>
+				<Dest>testdir1-1</Dest>
+				<Dest>testdir1-2</Dest>
+			</Dests>
+			<FileMask>*.txt</FileMask>
+		</Folder>
+	</Folders>
+</root>
