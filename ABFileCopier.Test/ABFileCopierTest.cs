@@ -9,6 +9,8 @@ namespace AB.FileCopier.Test
         ABFileCopier filecopier = null;
         public ABFileCopierTest()
         {
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             filecopier = new ABFileCopier("FileCopier.xml");
         }
 
