@@ -1,13 +1,13 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.FileCopier.Service</RootNamespace>
     <OutputType>WinExe</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AssemblyName>ABFileCopierSer</AssemblyName>
-    <Version>1.1.30211.0</Version>
-    <AssemblyVersion>1.1.30211.0</AssemblyVersion>
-    <FileVersion>1.1.30211.0</FileVersion>
+    <Version>1.1.32223.1</Version>
+    <AssemblyVersion>1.1.32223.1</AssemblyVersion>
+    <FileVersion>1.1.32223.1</FileVersion>
     <ApplicationIcon>Resources\Images\ico_sfcser.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>

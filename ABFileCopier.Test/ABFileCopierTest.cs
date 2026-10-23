@@ -33,24 +33,24 @@ namespace AB.FileCopier.Test
             if (Directory.Exists("testdir1-2"))
                 Directory.Delete("testdir1-2", true);
 
-            Assert.IsTrue(File.Exists("testfile1\\test1.txt"));
-            Assert.IsTrue(File.Exists("testfile1\\test2.txt"));
-            Assert.IsFalse(File.Exists("testfile2\\test1-1.txt"));
-            Assert.IsFalse(File.Exists("testfile2\\test1-2.txt"));
-            Assert.IsFalse(File.Exists("testfile2\\test2-2.txt"));
-            Assert.IsFalse(Directory.Exists("testdir1-1"));
-            Assert.IsFalse(Directory.Exists("testdir1-2"));
+            Assert.That(File.Exists("testfile1\\test1.txt"), Is.EqualTo(true));
+            Assert.That(File.Exists("testfile1\\test2.txt"), Is.EqualTo(true));
+            Assert.That(File.Exists("testfile2\\test1-1.txt"), Is.EqualTo(false));
+            Assert.That(File.Exists("testfile2\\test1-2.txt"), Is.EqualTo(false));
+            Assert.That(File.Exists("testfile2\\test2-2.txt"), Is.EqualTo(false));
+            Assert.That(Directory.Exists("testdir1-1"), Is.EqualTo(false));
+            Assert.That(Directory.Exists("testdir1-2"), Is.EqualTo(false));
 
             filecopier.PerformCopy(ref messages, ref errors);
             Assert.That(messages.Length, Is.EqualTo(8));
             Assert.That(errors.Length, Is.EqualTo(0));
-            Assert.IsTrue(File.Exists("testfile1\\test1.txt"));
-            Assert.IsFalse(File.Exists("testfile1\\test2.txt"));
-            Assert.IsTrue(File.Exists("testfile2\\test1-1.txt"));
-            Assert.IsTrue(File.Exists("testfile2\\test1-2.txt"));
-            Assert.IsTrue(File.Exists("testfile2\\test2-2.txt"));
-            Assert.IsTrue(Directory.Exists("testdir1-1"));
-            Assert.IsTrue(Directory.Exists("testdir1-2"));
+            Assert.That(File.Exists("testfile1\\test1.txt"), Is.EqualTo(true));
+            Assert.That(File.Exists("testfile1\\test2.txt"), Is.EqualTo(false));
+            Assert.That(File.Exists("testfile2\\test1-1.txt"), Is.EqualTo(true));
+            Assert.That(File.Exists("testfile2\\test1-2.txt"), Is.EqualTo(true));
+            Assert.That(File.Exists("testfile2\\test2-2.txt"), Is.EqualTo(true));
+            Assert.That(Directory.Exists("testdir1-1"), Is.EqualTo(true));
+            Assert.That(Directory.Exists("testdir1-2"), Is.EqualTo(true));
         }
     }
 }

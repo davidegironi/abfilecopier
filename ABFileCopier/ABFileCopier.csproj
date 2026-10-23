@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.FileCopier.Service</RootNamespace>
@@ -6,8 +6,8 @@
     <Company>AvioBrain</Company>
     <Product>ABFileCopier</Product>
     <Copyright>Copyright (c) AvioBrain 2016</Copyright>
-    <AssemblyVersion>1.1.30211.0</AssemblyVersion>
-    <FileVersion>1.1.30211.0</FileVersion>
+    <AssemblyVersion>1.1.32223.1</AssemblyVersion>
+    <FileVersion>1.1.32223.1</FileVersion>
     <OutputPath>bin\$(Configuration)\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
