@@ -1,13 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿#if NETFRAMEWORK
 using System.ServiceProcess;
-using System.Text;
+#else
+using AB.Service;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using System;
+using System.Diagnostics;
+#endif
 
 namespace AB.FileCopier.Service
 {
     static class Program
     {
+#if NETFRAMEWORK
         /// <summary>
         /// The main entry point for the application.
         /// </summary>
@@ -23,5 +28,27 @@ namespace AB.FileCopier.Service
             };
             ServiceBase.Run(ServicesToRun);
         }
+#else
+        public static void Main(string[] args)
+        {
+            using var host = Host.CreateDefaultBuilder(args)
+                .UseWindowsService()
+                .ConfigureServices((hostContext, services) =>
+                {
+                    services.AddSingleton<ServiceWorker>();
+                    services.AddHostedService(provider => provider.GetRequiredService<ServiceWorker>());
+                })
+                .Build();
+
+            if (Environment.UserInteractive)
+            {
+                using var process = Process.GetCurrentProcess();
+                ABServiceConsole.ConsoleApp(args, process.MainModule.FileName, host.Services.GetRequiredService<ServiceWorker>());
+                return;
+            }
+
+            host.Run();
+        }
+#endif
     }
 }
