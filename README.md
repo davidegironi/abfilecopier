@@ -1,7 +1,7 @@
 About
 ===
 
-**ABFileCopier** is an helper service to copy files and folders.
+**ABFileCopier** provides a Windows service for copying files and folders.
 
 ## Development
 
