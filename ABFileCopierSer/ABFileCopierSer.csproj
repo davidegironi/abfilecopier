@@ -74,7 +74,6 @@
     <Content Include="FileCopier.xml">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Content>
-    <Content Include="Resources\Images\ico_sfcser.ico" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\ABFileCopier\ABFileCopier.csproj" />
