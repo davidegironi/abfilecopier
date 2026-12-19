@@ -5,9 +5,9 @@
     <OutputType>WinExe</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AssemblyName>ABFileCopierSer</AssemblyName>
-    <Version>1.1.32417.1</Version>
-    <AssemblyVersion>1.1.32417.1</AssemblyVersion>
-    <FileVersion>1.1.32417.1</FileVersion>
+    <Version>1.1.32418.1</Version>
+    <AssemblyVersion>1.1.32418.1</AssemblyVersion>
+    <FileVersion>1.1.32418.1</FileVersion>
     <ApplicationIcon>Resources\Images\ico_sfcser.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
@@ -28,7 +28,7 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.Service" Version="1.2.32417.1" />
+    <PackageReference Include="AvioBrain.Service" Version="1.2.32418.1" />
     <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="NCrontab" Version="3.4.0" />
   </ItemGroup>
