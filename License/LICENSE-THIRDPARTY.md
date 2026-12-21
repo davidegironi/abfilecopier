@@ -9,7 +9,7 @@ Projects scanned: 3. Package/version entries: 116.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.Service | 1.2.32418.1 | Direct | net472, net8.0, netcoreapp3.1 | ABFileCopierSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.Service | 1.2.32420.1 | Direct | net472, net8.0, netcoreapp3.1 | ABFileCopierSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | log4net | 3.6.0 | Direct | net472, net8.0, netcoreapp3.1 | ABFileCopierSer.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | Microsoft.ApplicationInsights | 2.23.0 | Transitive | net472, net8.0 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
 | Microsoft.CodeCoverage | 17.13.0 | Transitive | netcoreapp3.1 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
@@ -107,7 +107,7 @@ Projects scanned: 3. Package/version entries: 116.
 | System.Memory | 4.5.4 | Transitive | netcoreapp3.1 | ABFileCopier.Test.csproj, ABFileCopierSer.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Memory | 4.6.3 | Transitive | net472 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Numerics.Vectors | 4.6.1 | Transitive | net472 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
-| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABFileCopier.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABFileCopier.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Reflection.Metadata | 8.0.0 | Transitive | net472 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Runtime.CompilerServices.Unsafe | 6.0.0 | Transitive | netcoreapp3.1 | ABFileCopierSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Runtime.CompilerServices.Unsafe | 6.1.2 | Transitive | net472 | ABFileCopier.Test.csproj | MIT | NuGet expression; verify package terms |
