@@ -6,8 +6,8 @@
     <Company>AvioBrain</Company>
     <Product>ABFileCopier</Product>
     <Copyright>Copyright (c) AvioBrain 2016</Copyright>
-    <AssemblyVersion>1.1.32422.1</AssemblyVersion>
-    <FileVersion>1.1.32422.1</FileVersion>
+    <AssemblyVersion>1.1.32423.1</AssemblyVersion>
+    <FileVersion>1.1.32423.1</FileVersion>
     <OutputPath>bin\$(Configuration)\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
